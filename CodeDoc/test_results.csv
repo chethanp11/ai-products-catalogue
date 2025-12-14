@@ -1,0 +1,43 @@
+2025-03-27T19:35:25.160233,functional,FAIL,0,"...FFF.F                                                                 [100%]
+=================================== FAILURES ===================================
+__________________ test_document_functionality_with_function ___________________
+test_main_CodeDoc.py:28: in test_document_functionality_with_function
+    assert result == ""Function: def test_function()""
+E   AssertionError: assert 'Function: de...t_function():' == 'Function: de...st_function()'
+E     
+E     - Function: def test_function()
+E     + Function: def test_function():
+E     ?                              +
+____________________ test_document_functionality_with_class ____________________
+test_main_CodeDoc.py:33: in test_document_functionality_with_class
+    assert result == ""Class: class TestClass""
+E   AssertionError: assert 'Class: class TestClass:' == 'Class: class TestClass'
+E     
+E     - Class: class TestClass
+E     + Class: class TestClass:
+E     ?                       +
+_____________ test_document_functionality_with_function_and_class ______________
+test_main_CodeDoc.py:38: in test_document_functionality_with_function_and_class
+    assert result == ""Function: def test_function()\nClass: class TestClass""
+E   AssertionError: assert 'Function: de...ss TestClass:' == 'Function: de...ass TestClass'
+E     
+E     - Function: def test_function()
+E     + Function: def test_function():
+E     ?                              +
+E     - Class: class TestClass
+E     + Class: class TestClass:
+E     ?                       +
+_____________________ test_review_code_with_mocked_os_walk _____________________
+test_main_CodeDoc.py:53: in test_review_code_with_mocked_os_walk
+    assert '/fake_dir/file1.py' in result
+E   AssertionError: assert '/fake_dir/file1.py' in {'error': 'Invalid or inaccessible path'}
+=========================== short test summary info ============================
+FAILED test_main_CodeDoc.py::test_document_functionality_with_function - Asse...
+FAILED test_main_CodeDoc.py::test_document_functionality_with_class - Asserti...
+FAILED test_main_CodeDoc.py::test_document_functionality_with_function_and_class
+FAILED test_main_CodeDoc.py::test_review_code_with_mocked_os_walk - Assertion...
+4 failed, 4 passed in 1.20s
+"
+2025-03-27T19:36:05.647403,functional,PASS,1,".......                                                                  [100%]
+7 passed in 0.09s
+"

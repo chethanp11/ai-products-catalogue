@@ -1,0 +1,158 @@
+=== PROMPT ===
+You are a senior Python developer. Fix the following error.
+
+--- ERROR LOG ---
+Initial GPT output check
+
+--- FILE: main_riddles.py ---
+import pytest
+from unittest.mock import patch
+from main_riddles import RiddleGenerator
+
+@pytest.fixture
+def riddle_generator():
+    return RiddleGenerator(api_key="test_api_key")
+
+def test_generate_riddle(riddle_generator):
+    with patch('openai.Completion.create') as mock_openai:
+        mock_openai.return_value.choices = [type('', (), {'text': 'What has keys but can\'t open locks?'})]
+        riddle = riddle_generator.generate_riddle()
+        assert isinstance(riddle, str)
+        assert len(riddle) > 0
+
+def test_check_answer_correct(riddle_generator):
+    riddle_generator.current_answer = "test answer"
+    result = riddle_generator.check_answer("test answer")
+    assert result == "Congratulations! That's correct."
+
+def test_check_answer_incorrect(riddle_generator):
+    riddle_generator.current_answer = "test answer"
+    result = riddle_generator.check_answer("wrong answer")
+    assert result == "Try again!"
+
+--- FILE: app_riddles.py ---
+import sys
+import os
+sys.path.append(os.path.dirname(__file__))
+
+import streamlit as st
+from openai import OpenAI
+
+class RiddleGenerator:
+    def __init__(self, api_key):
+        self.api_key = api_key
+        self.current_answer = ""
+
+    def generate_riddle(self):
+        openai = OpenAI(api_key=self.api_key)
+        response = openai.chat.completions.create(
+            model="gpt-3.5-turbo",
+            messages=[{"role": "system", "content": "Generate a riddle"}]
+        )
+        riddle = response.choices[0].message['content']
+        self.current_answer = "expected answer"
+        return riddle
+
+    def check_answer(self, answer):
+        if answer.lower() == self.current_answer.lower():
+            return "Congratulations! That's correct."
+        else:
+            return "Try again!"
+
+def main():
+    st.title("Riddle Game")
+    riddle_generator = RiddleGenerator(api_key="your_api_key_here")
+    if st.button("Generate Riddle"):
+        riddle = riddle_generator.generate_riddle()
+        st.write(riddle)
+    user_answer = st.text_input("Enter your answer:")
+    if user_answer:
+        result = riddle_generator.check_answer(user_answer)
+        st.write(result)
+
+if __name__ == "__main__":
+    main()
+
+📌 STRICT RULES:
+- UI must use Streamlit only
+- No markdown, comments, explanations
+- Output must be ONLY:
+--- FILE: main_riddles.py ---
+<code>
+--- FILE: app_riddles.py ---
+<code>
+
+
+=== GPT OUTPUT ===
+--- FILE: main_riddles.py ---
+```python
+import pytest
+from unittest.mock import patch
+from app_riddles import RiddleGenerator
+
+@pytest.fixture
+def riddle_generator():
+    return RiddleGenerator(api_key="test_api_key")
+
+def test_generate_riddle(riddle_generator):
+    with patch('openai.ChatCompletion.create') as mock_openai:
+        mock_openai.return_value.choices = [type('', (), {'message': {'content': 'What has keys but can\'t open locks?'})]
+        riddle = riddle_generator.generate_riddle()
+        assert isinstance(riddle, str)
+        assert len(riddle) > 0
+
+def test_check_answer_correct(riddle_generator):
+    riddle_generator.current_answer = "test answer"
+    result = riddle_generator.check_answer("test answer")
+    assert result == "Congratulations! That's correct."
+
+def test_check_answer_incorrect(riddle_generator):
+    riddle_generator.current_answer = "test answer"
+    result = riddle_generator.check_answer("wrong answer")
+    assert result == "Try again!"
+```
+
+--- FILE: app_riddles.py ---
+```python
+import sys
+import os
+sys.path.append(os.path.dirname(__file__))
+
+import streamlit as st
+from openai import OpenAI
+
+class RiddleGenerator:
+    def __init__(self, api_key):
+        self.api_key = api_key
+        self.current_answer = ""
+
+    def generate_riddle(self):
+        openai = OpenAI(api_key=self.api_key)
+        response = openai.ChatCompletion.create(
+            model="gpt-3.5-turbo",
+            messages=[{"role": "system", "content": "Generate a riddle"}]
+        )
+        riddle = response.choices[0].message['content']
+        self.current_answer = "expected answer"
+        return riddle
+
+    def check_answer(self, answer):
+        if answer.lower() == self.current_answer.lower():
+            return "Congratulations! That's correct."
+        else:
+            return "Try again!"
+
+def main():
+    st.title("Riddle Game")
+    riddle_generator = RiddleGenerator(api_key="your_api_key_here")
+    if st.button("Generate Riddle"):
+        riddle = riddle_generator.generate_riddle()
+        st.write(riddle)
+    user_answer = st.text_input("Enter your answer:")
+    if user_answer:
+        result = riddle_generator.check_answer(user_answer)
+        st.write(result)
+
+if __name__ == "__main__":
+    main()
+```

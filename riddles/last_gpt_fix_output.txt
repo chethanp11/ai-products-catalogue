@@ -1,0 +1,32 @@
+--- FILE: main_riddles.py ---
+```python
+import streamlit as st
+from app_riddles import main as app_main
+
+def configure_app():
+    st.set_page_config(page_title="Riddle Game", layout="centered")
+
+def main():
+    configure_app()
+    app_main()
+
+if __name__ == "__main__":
+    main()
+```
+
+--- FILE: app_riddles.py ---
+```python
+import streamlit as st
+from openai import OpenAI
+
+def main():
+    st.title("Riddle Game")
+    user_input = st.text_input("Enter your riddle:")
+    if user_input:
+        openai = OpenAI()
+        response = openai.chat.completions.create(
+            model="gpt-3.5-turbo",
+            messages=[{"role": "user", "content": user_input}]
+        )
+        st.write(response.choices[0].message['content'])
+```

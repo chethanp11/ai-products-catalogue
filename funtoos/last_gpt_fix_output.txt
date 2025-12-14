@@ -1,0 +1,31 @@
+--- FILE: main_funtoos.py ---
+import random
+
+def get_punchline(word):
+    punchlines = {
+        'cat': ['Why did the cat sit on the computer? Because it wanted to keep an eye on the mouse!',
+                'What do you call a pile of cats? A meowtain!'],
+        'dog': ['Why did the dog sit in the shade? Because it didn\'t want to be a hot dog!',
+                'What do you call a cold dog? A chili dog!']
+    }
+    default_message = 'Why don\'t scientists trust atoms? Because they make up everything!'
+    if word in punchlines:
+        return random.choice(punchlines[word])
+    return default_message
+
+--- FILE: app_funtoos.py ---
+import sys
+import os
+sys.path.append(os.path.dirname(__file__))
+
+import streamlit as st
+from main_funtoos import get_punchline
+
+st.title("Funtoos Punchline Generator")
+word = st.text_input("Enter a word:")
+if st.button("Generate Punchline"):
+    if word.strip():
+        punchline = get_punchline(word.strip().lower())
+        st.write(punchline)
+    else:
+        st.write("Please enter a word to generate a punchline.")

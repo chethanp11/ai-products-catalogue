@@ -1,0 +1,470 @@
+2025-03-27T18:11:55.486113,functional,FAIL,0,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.13s
+"
+2025-03-27T18:12:08.287316,functional,FAIL,1,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.15s
+"
+2025-03-27T18:12:24.444046,functional,FAIL,2,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.17s
+"
+2025-03-27T18:12:44.826419,functional,FAIL,3,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.11s
+"
+2025-03-27T18:13:27.291699,functional,FAIL,0,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.14s
+"
+2025-03-27T18:13:41.965103,functional,PASS,1,"............                                                             [100%]
+12 passed in 0.04s
+"
+2025-03-27T18:19:57.957203,functional,FAIL,0,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.15s
+"
+2025-03-27T18:20:09.600931,functional,FAIL,1,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.13s
+"
+2025-03-27T18:20:26.865362,functional,PASS,2,"..........                                                               [100%]
+10 passed in 0.03s
+"
+2025-03-27T18:30:35.300927,functional,FAIL,0,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.14s
+"
+2025-03-27T18:30:51.219338,functional,PASS,1,"..............                                                           [100%]
+14 passed in 0.03s
+"
+2025-03-27T19:08:50.565203,functional,PASS,0,"............                                                             [100%]
+12 passed in 0.03s
+"
+2025-03-27T19:25:13.862269,functional,FAIL,0,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.13s
+"
+2025-03-27T19:25:21.213766,functional,FAIL,1,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.13s
+"
+2025-03-27T19:25:33.450764,functional,FAIL,2,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.12s
+"
+2025-03-27T19:25:33.452622,launch_check,FAIL,2,"❌ UI launch error: invalid syntax (app_SchoolAura.py, line 36)"
+2025-03-27T19:25:40.219439,functional,FAIL,3,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.13s
+"
+2025-03-27T19:25:50.674699,functional,FAIL,0,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.13s
+"
+2025-03-27T19:25:57.248749,functional,FAIL,1,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.17s
+"
+2025-03-27T19:26:04.629397,functional,FAIL,2,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.14s
+"
+2025-03-27T19:26:10.947676,functional,FAIL,3,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.16s
+"
+2025-03-27T19:26:19.668431,functional,FAIL,0,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.15s
+"
+2025-03-27T19:26:26.717138,functional,FAIL,1,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.13s
+"
+2025-03-27T19:26:26.719412,launch_check,FAIL,1,"❌ UI launch error: invalid syntax (app_SchoolAura.py, line 37)"
+2025-03-27T19:26:33.448532,functional,FAIL,2,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.13s
+"
+2025-03-27T19:26:39.547784,functional,FAIL,3,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.14s
+"
+2025-03-27T19:26:48.126516,functional,FAIL,0,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.15s
+"
+2025-03-27T19:27:04.732058,functional,PASS,1,"............                                                             [100%]
+12 passed in 0.03s
+"
+2025-03-27T19:27:04.734547,launch_check,FAIL,1,"❌ UI launch error: invalid syntax (app_SchoolAura.py, line 37)"
+2025-03-27T19:27:14.784121,functional,FAIL,2,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.18s
+"
+2025-03-27T19:27:21.280816,functional,FAIL,3,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.12s
+"
+2025-03-27T19:27:43.038747,functional,FAIL,0,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.12s
+"
+2025-03-27T19:27:55.485837,functional,FAIL,1,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.11s
+"
+2025-03-27T19:27:55.487512,launch_check,FAIL,1,"❌ UI launch error: invalid syntax (app_SchoolAura.py, line 36)"
+2025-03-27T19:28:02.762179,functional,FAIL,2,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.11s
+"
+2025-03-27T19:28:09.692193,functional,FAIL,3,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.12s
+"
+2025-03-27T19:28:19.359800,functional,FAIL,0,"
+==================================== ERRORS ====================================
+___________________ ERROR collecting test_main_SchoolAura.py ___________________
+ImportError while importing test module '/home/ubuntu/Dev/Products/SchoolAura/1.0/test_main_SchoolAura.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test_main_SchoolAura.py:2: in <module>
+    from main import SchoolERP
+E   ModuleNotFoundError: No module named 'main'
+=========================== short test summary info ============================
+ERROR test_main_SchoolAura.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.11s
+"
+2025-03-27T19:28:25.829591,functional,PASS,1,"............                                                             [100%]
+12 passed in 0.03s
+"

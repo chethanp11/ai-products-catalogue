@@ -1,0 +1,549 @@
+2025-03-23T06:10:54.903445,functional,FAIL,0,"
+==================================== ERRORS ====================================
+____________________ ERROR collecting test_main_riddles.py _____________________
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/python.py:493: in importtestmodule
+    mod = import_path(
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/pathlib.py:587: in import_path
+    importlib.import_module(module_name)
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+<frozen importlib._bootstrap>:1387: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:935: in _load_unlocked
+    ???
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:176: in exec_module
+    source_stat, co = _rewrite_test(fn, self.config)
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:356: in _rewrite_test
+    tree = ast.parse(source, filename=strfn)
+/usr/lib/python3.12/ast.py:52: in parse
+    return compile(source, filename, mode, flags,
+E     File ""/home/ubuntu/projects/chethan/riddles/test_main_riddles.py"", line 1
+E       ```python
+E       ^
+E   SyntaxError: invalid syntax
+=========================== short test summary info ============================
+ERROR test_main_riddles.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.22s
+"
+2025-03-23T06:10:54.904997,launch_check,FAIL,1,❌ App crashed on launch: No module named 'main_riddles'
+2025-03-23T06:10:57.604526,functional,FAIL,1,"
+==================================== ERRORS ====================================
+____________________ ERROR collecting test_main_riddles.py _____________________
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/python.py:493: in importtestmodule
+    mod = import_path(
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/pathlib.py:587: in import_path
+    importlib.import_module(module_name)
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+<frozen importlib._bootstrap>:1387: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:935: in _load_unlocked
+    ???
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:176: in exec_module
+    source_stat, co = _rewrite_test(fn, self.config)
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:356: in _rewrite_test
+    tree = ast.parse(source, filename=strfn)
+/usr/lib/python3.12/ast.py:52: in parse
+    return compile(source, filename, mode, flags,
+E     File ""/home/ubuntu/projects/chethan/riddles/test_main_riddles.py"", line 1
+E       ```python
+E       ^
+E   SyntaxError: invalid syntax
+=========================== short test summary info ============================
+ERROR test_main_riddles.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.21s
+"
+2025-03-23T06:10:57.605858,launch_check,FAIL,2,❌ App crashed on launch: No module named 'main_riddles'
+2025-03-23T06:11:00.248884,functional,FAIL,2,"
+==================================== ERRORS ====================================
+____________________ ERROR collecting test_main_riddles.py _____________________
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/python.py:493: in importtestmodule
+    mod = import_path(
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/pathlib.py:587: in import_path
+    importlib.import_module(module_name)
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+<frozen importlib._bootstrap>:1387: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:935: in _load_unlocked
+    ???
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:176: in exec_module
+    source_stat, co = _rewrite_test(fn, self.config)
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:356: in _rewrite_test
+    tree = ast.parse(source, filename=strfn)
+/usr/lib/python3.12/ast.py:52: in parse
+    return compile(source, filename, mode, flags,
+E     File ""/home/ubuntu/projects/chethan/riddles/test_main_riddles.py"", line 1
+E       ```python
+E       ^
+E   SyntaxError: invalid syntax
+=========================== short test summary info ============================
+ERROR test_main_riddles.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.25s
+"
+2025-03-23T06:11:00.250219,launch_check,FAIL,3,❌ App crashed on launch: No module named 'main_riddles'
+2025-03-23T06:11:02.821571,functional,FAIL,3,"
+==================================== ERRORS ====================================
+____________________ ERROR collecting test_main_riddles.py _____________________
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/python.py:493: in importtestmodule
+    mod = import_path(
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/pathlib.py:587: in import_path
+    importlib.import_module(module_name)
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+<frozen importlib._bootstrap>:1387: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:935: in _load_unlocked
+    ???
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:176: in exec_module
+    source_stat, co = _rewrite_test(fn, self.config)
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:356: in _rewrite_test
+    tree = ast.parse(source, filename=strfn)
+/usr/lib/python3.12/ast.py:52: in parse
+    return compile(source, filename, mode, flags,
+E     File ""/home/ubuntu/projects/chethan/riddles/test_main_riddles.py"", line 1
+E       ```python
+E       ^
+E   SyntaxError: invalid syntax
+=========================== short test summary info ============================
+ERROR test_main_riddles.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.21s
+"
+2025-03-23T06:11:02.822152,launch_check,FAIL,4,"❌ App crashed on launch: invalid syntax (app_riddles.py, line 1)"
+2025-03-23T06:11:11.291975,functional,FAIL,0,"
+==================================== ERRORS ====================================
+____________________ ERROR collecting test_main_riddles.py _____________________
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/python.py:493: in importtestmodule
+    mod = import_path(
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/pathlib.py:587: in import_path
+    importlib.import_module(module_name)
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+<frozen importlib._bootstrap>:1387: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:935: in _load_unlocked
+    ???
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:176: in exec_module
+    source_stat, co = _rewrite_test(fn, self.config)
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:356: in _rewrite_test
+    tree = ast.parse(source, filename=strfn)
+/usr/lib/python3.12/ast.py:52: in parse
+    return compile(source, filename, mode, flags,
+E     File ""/home/ubuntu/projects/chethan/riddles/test_main_riddles.py"", line 1
+E       ```python
+E       ^
+E   SyntaxError: invalid syntax
+=========================== short test summary info ============================
+ERROR test_main_riddles.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.25s
+"
+2025-03-23T06:11:11.293292,launch_check,FAIL,1,❌ App crashed on launch: No module named 'main_riddles'
+2025-03-23T06:11:18.835390,functional,FAIL,1,"
+==================================== ERRORS ====================================
+____________________ ERROR collecting test_main_riddles.py _____________________
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/python.py:493: in importtestmodule
+    mod = import_path(
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/pathlib.py:587: in import_path
+    importlib.import_module(module_name)
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+<frozen importlib._bootstrap>:1387: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:935: in _load_unlocked
+    ???
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:176: in exec_module
+    source_stat, co = _rewrite_test(fn, self.config)
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:356: in _rewrite_test
+    tree = ast.parse(source, filename=strfn)
+/usr/lib/python3.12/ast.py:52: in parse
+    return compile(source, filename, mode, flags,
+E     File ""/home/ubuntu/projects/chethan/riddles/test_main_riddles.py"", line 1
+E       ```python
+E       ^
+E   SyntaxError: invalid syntax
+=========================== short test summary info ============================
+ERROR test_main_riddles.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.24s
+"
+2025-03-23T06:11:18.836936,launch_check,FAIL,2,❌ App crashed on launch: No module named 'main_riddles'
+2025-03-23T06:11:21.501996,functional,FAIL,2,"
+==================================== ERRORS ====================================
+____________________ ERROR collecting test_main_riddles.py _____________________
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/python.py:493: in importtestmodule
+    mod = import_path(
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/pathlib.py:587: in import_path
+    importlib.import_module(module_name)
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+<frozen importlib._bootstrap>:1387: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:935: in _load_unlocked
+    ???
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:176: in exec_module
+    source_stat, co = _rewrite_test(fn, self.config)
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:356: in _rewrite_test
+    tree = ast.parse(source, filename=strfn)
+/usr/lib/python3.12/ast.py:52: in parse
+    return compile(source, filename, mode, flags,
+E     File ""/home/ubuntu/projects/chethan/riddles/test_main_riddles.py"", line 1
+E       ```python
+E       ^
+E   SyntaxError: invalid syntax
+=========================== short test summary info ============================
+ERROR test_main_riddles.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.22s
+"
+2025-03-23T06:11:21.503222,launch_check,FAIL,3,❌ App crashed on launch: No module named 'main_riddles'
+2025-03-23T06:11:23.914682,functional,FAIL,3,"
+==================================== ERRORS ====================================
+____________________ ERROR collecting test_main_riddles.py _____________________
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/python.py:493: in importtestmodule
+    mod = import_path(
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/pathlib.py:587: in import_path
+    importlib.import_module(module_name)
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+<frozen importlib._bootstrap>:1387: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:935: in _load_unlocked
+    ???
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:176: in exec_module
+    source_stat, co = _rewrite_test(fn, self.config)
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:356: in _rewrite_test
+    tree = ast.parse(source, filename=strfn)
+/usr/lib/python3.12/ast.py:52: in parse
+    return compile(source, filename, mode, flags,
+E     File ""/home/ubuntu/projects/chethan/riddles/test_main_riddles.py"", line 1
+E       ```python
+E       ^
+E   SyntaxError: invalid syntax
+=========================== short test summary info ============================
+ERROR test_main_riddles.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.20s
+"
+2025-03-23T06:11:23.915898,launch_check,FAIL,4,❌ App crashed on launch: No module named 'main_riddles'
+2025-03-23T06:11:35.406734,functional,FAIL,0,"
+==================================== ERRORS ====================================
+____________________ ERROR collecting test_main_riddles.py _____________________
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/python.py:493: in importtestmodule
+    mod = import_path(
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/pathlib.py:587: in import_path
+    importlib.import_module(module_name)
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+<frozen importlib._bootstrap>:1387: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:935: in _load_unlocked
+    ???
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:176: in exec_module
+    source_stat, co = _rewrite_test(fn, self.config)
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:356: in _rewrite_test
+    tree = ast.parse(source, filename=strfn)
+/usr/lib/python3.12/ast.py:52: in parse
+    return compile(source, filename, mode, flags,
+E     File ""/home/ubuntu/projects/chethan/riddles/test_main_riddles.py"", line 1
+E       ```python
+E       ^
+E   SyntaxError: invalid syntax
+=========================== short test summary info ============================
+ERROR test_main_riddles.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.26s
+"
+2025-03-23T06:11:35.407458,launch_check,FAIL,1,"❌ App crashed on launch: invalid syntax (app_riddles.py, line 1)"
+2025-03-23T06:11:38.672717,functional,FAIL,1,"
+==================================== ERRORS ====================================
+____________________ ERROR collecting test_main_riddles.py _____________________
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/python.py:493: in importtestmodule
+    mod = import_path(
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/pathlib.py:587: in import_path
+    importlib.import_module(module_name)
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+<frozen importlib._bootstrap>:1387: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:935: in _load_unlocked
+    ???
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:176: in exec_module
+    source_stat, co = _rewrite_test(fn, self.config)
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:356: in _rewrite_test
+    tree = ast.parse(source, filename=strfn)
+/usr/lib/python3.12/ast.py:52: in parse
+    return compile(source, filename, mode, flags,
+E     File ""/home/ubuntu/projects/chethan/riddles/test_main_riddles.py"", line 1
+E       ```python
+E       ^
+E   SyntaxError: invalid syntax
+=========================== short test summary info ============================
+ERROR test_main_riddles.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.30s
+"
+2025-03-23T06:11:38.674021,launch_check,FAIL,2,❌ App crashed on launch: No module named 'main_riddles'
+2025-03-23T06:11:43.456065,functional,FAIL,2,"
+==================================== ERRORS ====================================
+____________________ ERROR collecting test_main_riddles.py _____________________
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/python.py:493: in importtestmodule
+    mod = import_path(
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/pathlib.py:587: in import_path
+    importlib.import_module(module_name)
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+<frozen importlib._bootstrap>:1387: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:935: in _load_unlocked
+    ???
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:176: in exec_module
+    source_stat, co = _rewrite_test(fn, self.config)
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:356: in _rewrite_test
+    tree = ast.parse(source, filename=strfn)
+/usr/lib/python3.12/ast.py:52: in parse
+    return compile(source, filename, mode, flags,
+E     File ""/home/ubuntu/projects/chethan/riddles/test_main_riddles.py"", line 1
+E       ```python
+E       ^
+E   SyntaxError: invalid syntax
+=========================== short test summary info ============================
+ERROR test_main_riddles.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.26s
+"
+2025-03-23T06:11:43.456649,launch_check,FAIL,3,"❌ App crashed on launch: invalid syntax (app_riddles.py, line 1)"
+2025-03-23T06:11:46.184333,functional,FAIL,3,"
+==================================== ERRORS ====================================
+____________________ ERROR collecting test_main_riddles.py _____________________
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/python.py:493: in importtestmodule
+    mod = import_path(
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/pathlib.py:587: in import_path
+    importlib.import_module(module_name)
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+<frozen importlib._bootstrap>:1387: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:935: in _load_unlocked
+    ???
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:176: in exec_module
+    source_stat, co = _rewrite_test(fn, self.config)
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:356: in _rewrite_test
+    tree = ast.parse(source, filename=strfn)
+/usr/lib/python3.12/ast.py:52: in parse
+    return compile(source, filename, mode, flags,
+E     File ""/home/ubuntu/projects/chethan/riddles/test_main_riddles.py"", line 1
+E       ```python
+E       ^
+E   SyntaxError: invalid syntax
+=========================== short test summary info ============================
+ERROR test_main_riddles.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.24s
+"
+2025-03-23T06:11:46.188598,launch_check,FAIL,4,❌ App crashed on launch: No module named 'main_riddles'
+2025-03-23T06:11:56.040001,functional,FAIL,0,"
+==================================== ERRORS ====================================
+____________________ ERROR collecting test_main_riddles.py _____________________
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/python.py:493: in importtestmodule
+    mod = import_path(
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/pathlib.py:587: in import_path
+    importlib.import_module(module_name)
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+<frozen importlib._bootstrap>:1387: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:935: in _load_unlocked
+    ???
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:176: in exec_module
+    source_stat, co = _rewrite_test(fn, self.config)
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:356: in _rewrite_test
+    tree = ast.parse(source, filename=strfn)
+/usr/lib/python3.12/ast.py:52: in parse
+    return compile(source, filename, mode, flags,
+E     File ""/home/ubuntu/projects/chethan/riddles/test_main_riddles.py"", line 1
+E       ```python
+E       ^
+E   SyntaxError: invalid syntax
+=========================== short test summary info ============================
+ERROR test_main_riddles.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.21s
+"
+2025-03-23T06:11:56.040518,launch_check,FAIL,1,"❌ App crashed on launch: invalid syntax (app_riddles.py, line 1)"
+2025-03-23T06:11:58.995796,functional,FAIL,1,"
+==================================== ERRORS ====================================
+____________________ ERROR collecting test_main_riddles.py _____________________
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/python.py:493: in importtestmodule
+    mod = import_path(
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/pathlib.py:587: in import_path
+    importlib.import_module(module_name)
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+<frozen importlib._bootstrap>:1387: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:935: in _load_unlocked
+    ???
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:176: in exec_module
+    source_stat, co = _rewrite_test(fn, self.config)
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:356: in _rewrite_test
+    tree = ast.parse(source, filename=strfn)
+/usr/lib/python3.12/ast.py:52: in parse
+    return compile(source, filename, mode, flags,
+E     File ""/home/ubuntu/projects/chethan/riddles/test_main_riddles.py"", line 1
+E       ```python
+E       ^
+E   SyntaxError: invalid syntax
+=========================== short test summary info ============================
+ERROR test_main_riddles.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.23s
+"
+2025-03-23T06:11:58.997070,launch_check,FAIL,2,❌ App crashed on launch: No module named 'main_riddles'
+2025-03-23T06:12:01.716372,functional,FAIL,2,"
+==================================== ERRORS ====================================
+____________________ ERROR collecting test_main_riddles.py _____________________
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/python.py:493: in importtestmodule
+    mod = import_path(
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/pathlib.py:587: in import_path
+    importlib.import_module(module_name)
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+<frozen importlib._bootstrap>:1387: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:935: in _load_unlocked
+    ???
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:176: in exec_module
+    source_stat, co = _rewrite_test(fn, self.config)
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:356: in _rewrite_test
+    tree = ast.parse(source, filename=strfn)
+/usr/lib/python3.12/ast.py:52: in parse
+    return compile(source, filename, mode, flags,
+E     File ""/home/ubuntu/projects/chethan/riddles/test_main_riddles.py"", line 1
+E       ```python
+E       ^
+E   SyntaxError: invalid syntax
+=========================== short test summary info ============================
+ERROR test_main_riddles.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.21s
+"
+2025-03-23T06:12:01.716918,launch_check,FAIL,3,"❌ App crashed on launch: invalid syntax (app_riddles.py, line 1)"
+2025-03-23T06:12:04.953203,functional,FAIL,3,"
+==================================== ERRORS ====================================
+____________________ ERROR collecting test_main_riddles.py _____________________
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/python.py:493: in importtestmodule
+    mod = import_path(
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/pathlib.py:587: in import_path
+    importlib.import_module(module_name)
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+<frozen importlib._bootstrap>:1387: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:935: in _load_unlocked
+    ???
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:176: in exec_module
+    source_stat, co = _rewrite_test(fn, self.config)
+../../../ai_dev_assistant/jupyter_env/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:356: in _rewrite_test
+    tree = ast.parse(source, filename=strfn)
+/usr/lib/python3.12/ast.py:52: in parse
+    return compile(source, filename, mode, flags,
+E     File ""/home/ubuntu/projects/chethan/riddles/test_main_riddles.py"", line 1
+E       ```python
+E       ^
+E   SyntaxError: invalid syntax
+=========================== short test summary info ============================
+ERROR test_main_riddles.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.22s
+"
+2025-03-23T06:12:04.953820,launch_check,FAIL,4,"❌ App crashed on launch: invalid syntax (app_riddles.py, line 1)"
+2025-03-25T15:40:26.222669,functional,FAIL,0,"..F                                                                      [100%]
+=================================== FAILURES ===================================
+__________________________ test_main_rerun_exception ___________________________
+test_main_riddles.py:22: in test_main_rerun_exception
+    main()
+main_riddles.py:9: in main
+    app_main()
+/usr/lib/python3.12/unittest/mock.py:1134: in __call__
+    return self._mock_call(*args, **kwargs)
+/usr/lib/python3.12/unittest/mock.py:1138: in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+/usr/lib/python3.12/unittest/mock.py:1193: in _execute_mock_call
+    raise effect
+E   TypeError: RerunException.__init__() missing 1 required positional argument: 'rerun_data'
+=========================== short test summary info ============================
+FAILED test_main_riddles.py::test_main_rerun_exception - TypeError: RerunExce...
+1 failed, 2 passed in 1.02s
+"
+2025-03-25T15:40:31.047027,functional,PASS,1,"...                                                                      [100%]
+3 passed in 0.84s
+"

@@ -1,0 +1,49 @@
+--- FILE: main_CodeDoc2.py ---
+import os
+
+def generate_documentation(file_path):
+    return f"- Functionality of {file_path}"
+
+def get_files_in_directory(directory):
+    file_list = []
+    for root, _, files in os.walk(directory):
+        for file in files:
+            file_list.append(os.path.join(root, file))
+    return file_list
+
+def process_directory(directory):
+    if not os.path.isdir(directory):
+        return {"error": "Invalid directory path"}
+    file_list = get_files_in_directory(directory)
+    documentation = {}
+    for file_path in file_list:
+        try:
+            documentation[file_path] = generate_documentation(file_path)
+        except Exception as e:
+            documentation[file_path] = str(e)
+    return documentation
+--- FILE: app_CodeDoc2.py ---
+import sys
+import os
+sys.path.append(os.path.dirname(__file__))
+
+import streamlit as st
+from main_CodeDoc2 import process_directory
+
+def main():
+    st.title("Code Documenter")
+    directory = st.text_input("Enter Unix Folder Path:")
+    if st.button("Generate Documentation"):
+        if directory:
+            result = process_directory(directory)
+            if "error" in result:
+                st.error(result["error"])
+            else:
+                for file_path, doc in result.items():
+                    st.subheader(file_path)
+                    st.text(doc)
+        else:
+            st.error("Please enter a valid directory path.")
+
+if __name__ == "__main__":
+    main()

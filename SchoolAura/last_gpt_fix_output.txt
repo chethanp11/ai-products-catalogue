@@ -1,0 +1,51 @@
+Here are the updated files based on your requirements:
+
+--- FILE: main_SchoolAura.py ---
+```python
+class SchoolERP:
+    def __init__(self):
+        self.credentials = {
+            'teacher': {'user_id': 'teacher1', 'password': 'teach123'},
+            'student': {'user_id': 'student1', 'password': 'stud123'},
+            'admin': {'user_id': 'admin1', 'password': 'admin123'}
+        }
+
+    def authenticate(self, role, user_id, password):
+        user = self.credentials.get(role)
+        if user and user['user_id'] == user_id and user['password'] == password:
+            return True
+        return False
+```
+
+--- FILE: app_SchoolAura.py ---
+```python
+import streamlit as st
+from main_SchoolAura import SchoolERP
+
+erp = SchoolERP()
+
+def display_welcome_message():
+    st.title("School ERP")
+
+def login_screen():
+    display_welcome_message()
+    role = st.selectbox("Select User Type", ["Teacher", "Student", "Admin"])
+    user_id = st.text_input(f"{role} ID")
+    password = st.text_input("Password", type="password")
+    
+    if st.button("Login"):
+        if user_id and password:
+            if erp.authenticate(role.lower(), user_id, password):
+                st.success(f"Welcome, {role}!")
+            else:
+                st.error("Invalid credentials")
+        else:
+            st.error("Please fill in all fields")
+
+def main():
+    st.set_page_config(page_title="School ERP", layout="centered")
+    login_screen()
+
+if __name__ == "__main__":
+    main()
+```
